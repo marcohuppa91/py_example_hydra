@@ -1,12 +1,11 @@
-from hydraex import config
-import hydraex.printer as printer
-from hydraex import root
-from base import Test
-
-printer.show(5)
+from hydraex import config, root
 print(config)
 print(config.root)
 print(root)
 
+import hydraex.printer as printer
+printer.show(5)
+
+from base import Test
 test = Test(config.base)
 test.print_config()
