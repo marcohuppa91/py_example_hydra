@@ -1,0 +1,3 @@
+[submodule "packages/base"]
+	path = packages/base
+	url = https://github.com/marcohuppa91/py_example_base.git

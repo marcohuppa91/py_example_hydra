@@ -1,0 +1,4 @@
+defaults:
+  - general: general
+  - base: base
+  - _self_
