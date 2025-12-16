@@ -2,7 +2,7 @@ from hydraex import config, root
 print(config)
 print(config.root)
 print(root)
-
+print(config.base)
 import hydraex.printer as printer
 printer.show(5)
 

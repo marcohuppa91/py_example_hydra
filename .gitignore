@@ -1,3 +1,5 @@
 /.idea/
 /venv/
+/.venv/
 /src/hydraex.egg-info
+/packages/base/src/base.egg-info/
